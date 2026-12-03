@@ -28,7 +28,7 @@ main {
 h1 { font-size: 1.7rem; line-height: 1.25; margin: 16px 0 4px; }
 h2 { font-size: 1.15rem; margin: 32px 0 8px; }
 p, ul { margin: 0 0 12px; }
-ul { padding-left: 22px; }
+ul { padding-inline-start: 22px; }
 li { margin-bottom: 6px; }
 a { color: var(--accent); }
 .meta, .lang { color: var(--muted); font-size: 0.95rem; }
